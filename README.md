@@ -4,6 +4,10 @@
 399-vertex reference in HorizonMath. The construction, [edge list](horizon/graph105.json),
 [Lean proof](horizon/Graph105.lean), two checkers and the local benchmark output are available.
 
+For this [degree class](horizon/LOWER_BOUND.md) the order must be at
+least 77. A [separate block construction](blocks/) gives a cut criterion
+for generators of many larger examples and counts isomorphism classes.
+
 ## STI graphs of girth six and unbounded diameter
 
 For every odd $k\ge5$, two explicit graphs on $671k$ vertices have girth

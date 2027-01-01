@@ -9,7 +9,8 @@ This lowers the 399-vertex construction bound by 294 vertices for
 [HorizonMath's stepwise_girth_eight problem](https://github.com/ewang26/HorizonMath/blob/0a84343c99034640c99f0d602b1676ef41fb2022/data/problems_expanded_additions.json).
 The reference graph on 399 vertices is due to
 [A. A. Dobrynin, Proposition 1](https://arxiv.org/pdf/2612.31205).
-We make no claim of minimality or of an official score.
+The [lower bound of 77](LOWER_BOUND.md) applies to the (4,3)-biregular
+case only. We make no claim of minimality or of an official score.
 
 ## Construction
 
