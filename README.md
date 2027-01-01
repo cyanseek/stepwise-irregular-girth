@@ -1,0 +1,64 @@
+# STI graphs of girth six and unbounded diameter
+
+For every odd $k\ge5$, two explicit graphs on $671k$ vertices have girth
+six and diameter $\max(k,6)$. At the ends of every edge, the sums of
+distances to all vertices differ by one. The two graphs have identical
+distance distributions at corresponding vertices and different adjacency
+spectra.
+
+Read the [proof and construction](PAPER.md). The starting point is
+[Dobrynin's two graphs of order 399](https://arxiv.org/abs/2612.31205),
+which already disprove the girth-four conjecture. Here the diameter grows
+without bound and there are just two transmission values.
+
+## Reproduce the checks
+
+[verify.py](verify.py) uses Python 3.9 or later with no dependencies.
+
+```sh
+python verify.py
+python verify.py --all-roots --k 5 6 7
+python verify.py --k 5 --twist 9 --edges twisted-5.txt
+```
+
+The default run computes the local distance table, checks eight starts in
+each finite graph (including vertices next to the seam), counts forward
+walks and tests changes to the parameters. The second command runs BFS
+from all 24,156 vertices across six graphs. The last command writes each
+undirected edge once as two space-separated 0-based vertex IDs. It requires
+a new output file. IDs run by layer, then middle coordinate, then field
+element, all in increasing order. Use twist 1 for the untwisted graph.
+
+| $k$ | vertices per graph | $T_{12}$ | $T_{10}$ | STI |
+|---:|---:|---:|---:|:---:|
+| 5 | 3,355 | 13,350 | 13,349 | yes |
+| 6 | 4,026 | 17,010 | 17,070 | no |
+| 7 | 4,697 | 21,402 | 21,401 | yes |
+
+## Lean verification
+
+[Strip.lean](Strip.lean) uses only Lean 4.36.0 and its standard library.
+Run from this directory with the toolchain in [lean-toolchain](lean-toolchain).
+
+```sh
+lean -j1 -DwarningAsError=true Strip.lean
+```
+
+* `exact_walk` proves that the computed masks encode the strip walk
+  relation. `saturation_certificate` checks both roots by kernel reduction.
+* `shortest_strip` and `shortest_quotient` prove exact minimal lengths at both
+  normalized roots. Competing lifts can have arbitrary label and field
+  coordinates on layers differing by a nonzero multiple of $2k$.
+* `all_transmissions` sums the resulting lengths for all $k\ge5$.
+  `stepwise_iff` proves that these two transmissions differ by one exactly
+  for odd $k$.
+
+The file prints axiom dependencies. The strip symmetries, interpretation
+by graph coverings, girth and spectral argument are given in the written
+proof. The Lean file focuses on distances and transmissions in the two
+normalized coordinate systems.
+
+## Status
+
+This is a computational research note. The construction, proofs and checks
+were developed with OpenAI Codex. No external review is claimed.
