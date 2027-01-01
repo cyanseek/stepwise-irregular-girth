@@ -1,6 +1,6 @@
 # A 105-vertex stepwise transmission irregular graph of girth eight
 
-**Sharp under symmetry.** [105 is the minimum](BIREGULAR.md) for bipartite graphs with a cycle, constant degree on each side and a transitive automorphism action on at least one side, subject to the girth and transmission conditions. The [Petersen construction and exhaustive check](SYMMETRY.md) explain this restriction. The unrestricted minimum is open.
+**Sharp with one transitive part.** The [minimum is 105](ONE_PART.md) for connected graphs with a cycle, girth at least eight and transmission difference one across each edge if the automorphism group acts transitively on one side of the bipartition. The other side can have different degrees and several orbits. The proof combines [the constant-degree case](BIREGULAR.md), [a cut argument](ONE_PART.md) and [finite orbit checks](ORBIT_CASES.md). The unrestricted minimum remains open.
 
 The graph below has 105 vertices, 180 edges, girth eight and diameter six.
 Its 45 vertices of degree four have transmission 412 and its 60 vertices
@@ -12,7 +12,7 @@ This lowers the 399-vertex construction bound by 294 vertices for
 The reference graph on 399 vertices is due to
 [A. A. Dobrynin, Proposition 1](https://arxiv.org/pdf/2612.31205).
 The [lower bound of 77](LOWER_BOUND.md) applies to the (4,3)-biregular
-case only. We make no claim of minimality or of an official score.
+case only. The benchmark output here is a local replay.
 
 ## Construction
 

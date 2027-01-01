@@ -4,9 +4,9 @@
 399-vertex reference in HorizonMath. The construction, [edge list](horizon/graph105.json),
 [Lean proof](horizon/Graph105.lean), two checkers and the local benchmark output are available.
 
-**Sharp under symmetry.** [105 is the minimum](horizon/BIREGULAR.md) for bipartite graphs with a cycle, constant degree on each side and a transitive automorphism action on at least one side, subject to the girth and transmission conditions. The [Petersen construction and exhaustive check](horizon/SYMMETRY.md) explain this restriction. The unrestricted minimum is open.
+**Sharp with one transitive part.** The [minimum is 105](horizon/ONE_PART.md) for connected graphs with a cycle, girth at least eight and transmission difference one across each edge if the automorphism group acts transitively on one side of the bipartition. The other side can have different degrees and several orbits. The proof combines [the constant-degree case](horizon/BIREGULAR.md), [a cut argument](horizon/ONE_PART.md) and [finite orbit checks](horizon/ORBIT_CASES.md). The unrestricted minimum remains open.
 
-For this [degree class](horizon/LOWER_BOUND.md) the order must be at
+For the [(4,3)-biregular class without prescribed symmetry](horizon/LOWER_BOUND.md) the order must be at
 least 77. A [separate block construction](blocks/) gives a cut criterion
 for generators of many larger examples and counts isomorphism classes.
 
