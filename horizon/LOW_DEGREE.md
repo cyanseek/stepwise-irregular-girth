@@ -1,5 +1,7 @@
 # A degree-two vertex forces at least 61 vertices
 
+**Further result.** A [general obstruction](MINIMUM_DEGREE.md) now excludes all degree-two vertices under these assumptions, even at girth six. The independent cut argument below is included for its intermediate inequalities.
+
 **Theorem.** Let $G$ be a finite connected simple graph with a cycle,
 girth at least eight and transmission difference one on every edge.
 If any vertex has degree two then $|V(G)|\ge61$. This includes all
