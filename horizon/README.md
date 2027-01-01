@@ -1,5 +1,7 @@
 # A 105-vertex stepwise transmission irregular graph of girth eight
 
+**Unrestricted bounds.** The minimum order lies in **[37, 105]**. In every finite connected simple graph with a cycle, girth at least eight and transmission difference one on every edge, [degree-two vertices are separated](SEPARATION.md). This gives a lower bound of 37 without symmetry or regularity. The 105-vertex example gives the upper bound.
+
 **Sharp with one transitive part.** The [minimum is 105](ONE_PART.md) for connected graphs with a cycle, girth at least eight and transmission difference one across each edge if the automorphism group acts transitively on one side of the bipartition. The other side can have different degrees and several orbits. The proof combines [the constant-degree case](BIREGULAR.md), [a cut argument](ONE_PART.md) and [finite orbit checks](ORBIT_CASES.md). The unrestricted minimum remains open.
 
 The graph below has 105 vertices, 180 edges, girth eight and diameter six.

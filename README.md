@@ -4,6 +4,8 @@
 399-vertex reference in HorizonMath. The construction, [edge list](horizon/graph105.json),
 [Lean proof](horizon/Graph105.lean), two checkers and the local benchmark output are available.
 
+**Unrestricted bounds.** The minimum order lies in **[37, 105]**. In every finite connected simple graph with a cycle, girth at least eight and transmission difference one on every edge, [degree-two vertices are separated](horizon/SEPARATION.md). This gives a lower bound of 37 without symmetry or regularity. The 105-vertex example gives the upper bound.
+
 **Sharp with one transitive part.** The [minimum is 105](horizon/ONE_PART.md) for connected graphs with a cycle, girth at least eight and transmission difference one across each edge if the automorphism group acts transitively on one side of the bipartition. The other side can have different degrees and several orbits. The proof combines [the constant-degree case](horizon/BIREGULAR.md), [a cut argument](horizon/ONE_PART.md) and [finite orbit checks](horizon/ORBIT_CASES.md). The unrestricted minimum remains open.
 
 **Without symmetry.** The [degree-two obstruction](horizon/SUBDIVISIONS.md)
