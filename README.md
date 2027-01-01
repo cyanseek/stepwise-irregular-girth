@@ -4,7 +4,7 @@
 399-vertex reference in HorizonMath. The construction, [edge list](horizon/graph105.json),
 [Lean proof](horizon/Graph105.lean), two checkers and the local benchmark output are available.
 
-**Unrestricted bounds.** The minimum order lies in **[57, 105]**. If a vertex has degree two, [a cut argument](horizon/LOW_DEGREE.md) using [separation](horizon/SEPARATION.md) gives at least 61 vertices. For higher minimum degree, [a finite check of 325 parameter choices](horizon/SMALL_ORDERS.md) rules out orders below 57. The [Python check](horizon/check_small_orders.py) leaves a possibility at 57. It does not construct a graph of this order.
+**Unrestricted bounds.** The minimum order lies in **[61, 105]**. If a vertex has degree two, [a cut argument](horizon/LOW_DEGREE.md) using [separation](horizon/SEPARATION.md) gives at least 61 vertices. For higher minimum degree, [a finite check of 325 parameter choices](horizon/SMALL_ORDERS.md) rules out orders below 57. An [initial screen](horizon/check_small_orders.py) leaves possibilities at 57. [Distance and degree counts](horizon/ORDERS_57_59.md) together with a [second finite check](horizon/check_57_59.py) now exclude both 57 and 59. Whether order 61 is attainable remains open.
 
 **Sharp with one transitive part.** The [minimum is 105](horizon/ONE_PART.md) for connected graphs with a cycle, girth at least eight and transmission difference one across each edge if the automorphism group acts transitively on one side of the bipartition. The other side can have different degrees and several orbits. The proof combines [the constant-degree case](horizon/BIREGULAR.md), [a cut argument](horizon/ONE_PART.md) and [finite orbit checks](horizon/ORBIT_CASES.md). The unrestricted minimum remains open.
 
