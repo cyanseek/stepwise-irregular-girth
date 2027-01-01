@@ -1,4 +1,10 @@
-# STI graphs of girth six and unbounded diameter
+# Stepwise transmission irregular graphs
+
+**Girth eight.** The [105-vertex graph](horizon/) improves the
+399-vertex reference in HorizonMath. The construction, [edge list](horizon/graph105.json),
+two checkers and the local benchmark output are available.
+
+## STI graphs of girth six and unbounded diameter
 
 For every odd $k\ge5$, two explicit graphs on $671k$ vertices have girth
 six and diameter $\max(k,6)$. At the ends of every edge, the sums of

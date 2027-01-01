@@ -1,0 +1,21 @@
+{
+  "problem_id": "stepwise_girth_eight",
+  "problem_index": 148,
+  "problem_title": "stepwise_girth_eight",
+  "valid": true,
+  "validator_message": "Stepwise transmission irregular with girth at least eight",
+  "validator_metrics": {
+    "vertices": 105
+  },
+  "baseline_comparison": {
+    "result": "beats_baseline",
+    "achieved_value": 105.0,
+    "baseline_value": 399.0,
+    "direction": "minimize",
+    "metric_name": "Number of vertices",
+    "improvement_percent": 73.68,
+    "notes": null
+  },
+  "error_type": null,
+  "error_message": null
+}
