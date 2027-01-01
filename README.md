@@ -2,7 +2,7 @@
 
 **Girth eight.** The [105-vertex graph](horizon/) improves the
 399-vertex reference in HorizonMath. The construction, [edge list](horizon/graph105.json),
-two checkers and the local benchmark output are available.
+[Lean proof](horizon/Graph105.lean), two checkers and the local benchmark output are available.
 
 ## STI graphs of girth six and unbounded diameter
 

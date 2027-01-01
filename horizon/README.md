@@ -111,6 +111,22 @@ python scripts/evaluate.py --dataset expanded --problem-id stepwise_girth_eight 
 
 The [local evaluator output](evaluation.json) reports `valid: true` and
 `beats_baseline` with 105 versus 399 vertices, a reduction of 73.68%.
-This is a single construction checked against a public task. It is
-neither a run on the full benchmark nor an official leaderboard entry.
+This output is for one public problem evaluated locally.
 The search and checks used OpenAI Codex.
+
+## Formal proof
+
+[Graph105.lean](Graph105.lean) uses only the standard library of Lean 4.36.0.
+Run from this directory with the repository's toolchain.
+
+```sh
+lean -j1 -DwarningAsError=true Graph105.lean
+```
+
+`Graph105.witness_105` expands the twelve shifts, checks the 180 edges
+and proves the symmetry and simplicity of the graph. It verifies shortest
+paths between every pair, the diameter, the lower bound on every simple cycle,
+a cycle of length eight, and the transmissions at both ends of every edge.
+The packed distances are proof hints. Each distance has a walk attaining it
+and a lower bound against arbitrary walks. The file prints the axiom
+dependencies of the main results.
