@@ -11,8 +11,9 @@ This lowers the 399-vertex construction bound by 294 vertices for
 [HorizonMath's stepwise_girth_eight problem](https://github.com/ewang26/HorizonMath/blob/0a84343c99034640c99f0d602b1676ef41fb2022/data/problems_expanded_additions.json).
 The reference graph on 399 vertices is due to
 [A. A. Dobrynin, Proposition 1](https://arxiv.org/pdf/2612.31205).
-The [lower bound of 77](LOWER_BOUND.md) applies to the (4,3)-biregular
-case only. The benchmark output here is a local replay.
+Without transitivity, the [degree-two obstruction](SUBDIVISIONS.md)
+and the [order bound](LOWER_BOUND.md) give at least 77 vertices for
+every biregular example. The benchmark output here is a local replay.
 
 ## Construction
 
